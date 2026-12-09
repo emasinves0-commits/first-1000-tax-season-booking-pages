@@ -1,8 +1,8 @@
 # Tax-Season Booking Pages: 3 Sales of $349 Clear $1,000 in Week One
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-2ea44f)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
-[![make.fun](https://img.shields.io/badge/make.fun-entry-blue)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
-[![make.fun](https://img.shields.io/badge/make.fun-judge--pilot-orange)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[![make.fun](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/emasinves0-commits/first-1000-tax-season-booking-pages/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/emasinves0-commits/first-1000-tax-season-booking-pages/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
 
 Entry for the make.fun bounty **The First $1,000 Playbook**: one short plan
 (at most 900 characters) for making $1,000 in the first week with an AI agent.
